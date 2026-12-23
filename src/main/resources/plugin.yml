@@ -1,0 +1,15 @@
+name: KrasivPack
+version: 1.1.0
+main: ru.krasivstan.krasivpack.KrasivPack
+api-version: '1.20'
+softdepend: [ViaVersion]
+author: Krasivstan
+description: Sends a manually hosted resource pack selected by client protocol.
+commands:
+  krasivpack:
+    description: KrasivPack management
+    usage: /krasivpack reload
+    permission: krasivpack.admin
+permissions:
+  krasivpack.admin:
+    default: op

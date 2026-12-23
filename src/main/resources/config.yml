@@ -1,0 +1,29 @@
+# KrasivPack 1.1.0
+# You upload ZIPs to Dropbox yourself, then paste direct-download URLs here.
+# SHA-1 is calculated from the final ZIP file and must be 40 hexadecimal characters.
+#
+# Important protocol groups:
+# 1.20.1 -> 763
+# 1.21.3 -> 768 (same protocol as 1.21.2; cannot distinguish these two clients)
+# 1.21.4 -> 769
+#
+# The plugin matches the protocol reported by ViaVersion, not a guessed client version.
+# If two Minecraft releases share a protocol, they must use the same configured pack.
+
+settings:
+  delay-ticks: 40
+  required: false
+  fallback-version: "1.21.3"
+
+packs:
+  "1.20.1":
+    url: "https://www.dropbox.com/scl/fi/REPLACE/pack-1.20.1.zip?dl=1"
+    sha1: "0000000000000000000000000000000000000000"
+
+  "1.21.3":
+    url: "https://www.dropbox.com/scl/fi/REPLACE/pack-1.21.3.zip?dl=1"
+    sha1: "0000000000000000000000000000000000000000"
+
+  "1.21.4":
+    url: "https://www.dropbox.com/scl/fi/REPLACE/pack-1.21.4.zip?dl=1"
+    sha1: "0000000000000000000000000000000000000000"
